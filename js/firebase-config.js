@@ -1,8 +1,8 @@
 window.LF_FIREBASE = {
-  apiKey: "PASTE_API_KEY_HERE",
+  apiKey: "AIzaSyCRCj67oTwTCrt41gR2BGqsAsWq9tcsozQ",
   authDomain: "capmus-lost-and-found.firebaseapp.com",
   projectId: "capmus-lost-and-found",
   storageBucket: "capmus-lost-and-found.firebasestorage.app",
   messagingSenderId: "887261359729",
-  appId: "PASTE_APP_ID_HERE"
+  appId:  "1:887261359729:web:872f054031c198a98b35d0"
 };
